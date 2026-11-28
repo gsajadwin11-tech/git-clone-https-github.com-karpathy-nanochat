@@ -1,0 +1,10 @@
+# SARA AI ENGINE 0.4.54 source integrity manifest
+# Generated from current sources at the final 0.4.56 commit.
+
+e38c30a566d0557f95829fb4900b8bbde2e2daac19091e55562e8c4375ee82b0  README.md
+ed5a38492684b6d16199be95f3fb31173a5d13d1e53715d8e62ead63711f0e29  SARA_COMPLIANCE_MATRIX.md
+d5f741a7a5df8db061b82e89fcfa338a80798dbc7654bcc6e832e756cf771c88  RELEASE_NOTES_0_4_54_FA.md
+90566c3a37426c474d15e4be6f8e87cf4c176f30b3ac027457a3de463adf74e8  sara/core/vision.py
+d7bc0b27d6fa0edb198c098c5505e0e4d83539a4cf113dd865fb338a633619ab  sara/core/store.py
+1fc23e858510ca1df2f087d637ff0e34f085917198e40f037340d8cd3e565b1d  sara/core/capability_registry.py
+10a5815f56ab4cc18ddccdf8a01c003516d97abecfed732590cf0d72f780db6c  tests/test_local_vision.py

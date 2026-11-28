@@ -1,0 +1,10 @@
+# SARA AI ENGINE 0.4.55 source integrity manifest
+# Generated from current sources at the final 0.4.56 commit.
+
+e38c30a566d0557f95829fb4900b8bbde2e2daac19091e55562e8c4375ee82b0  README.md
+ed5a38492684b6d16199be95f3fb31173a5d13d1e53715d8e62ead63711f0e29  SARA_COMPLIANCE_MATRIX.md
+e84df0541ef3661d5e35fa6b707b5e8a84e53cdec508b8768d5c93f0f76d87b5  RELEASE_NOTES_0_4_55_FA.md
+0559f8afb849e72037528027bef225faa754afb4b4a17aff80b5b8d352428665  sara/core/curriculum.py
+d7bc0b27d6fa0edb198c098c5505e0e4d83539a4cf113dd865fb338a633619ab  sara/core/store.py
+1fc23e858510ca1df2f087d637ff0e34f085917198e40f037340d8cd3e565b1d  sara/core/capability_registry.py
+96759d0ad9746d31f74ea9f69bb8a03f5688977e4e6f1576401dc06f2f53dda6  tests/test_curriculum.py
