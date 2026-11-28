@@ -1,0 +1,10 @@
+# Optional training environment. Install in a dedicated virtual environment.
+# Select the PyTorch wheel matching the installed NVIDIA driver/CUDA first.
+# These packages are not required for ordinary SARA inference.
+torch
+transformers>=4.51.0
+peft
+datasets
+accelerate
+bitsandbytes
+safetensors

@@ -1,0 +1,3 @@
+# Optional local speaker embeddings. Install only when speaker recognition is needed.
+# Install a compatible local PyTorch build first for the target CPU/CUDA setup.
+speechbrain>=1.0
